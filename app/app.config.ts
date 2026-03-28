@@ -1,5 +1,5 @@
 export default defineAppConfig({
-  title: "EZ Dance",
+  title: "bm-v2",
   // https://ui.nuxt.com/docs/getting-started/theme/design-system#extend-colors
   ui: {
     colors: {
